@@ -25,7 +25,7 @@ Bu proje, Android platformu için Kotlin ve Jetpack Compose ile geliştirilmiş 
 
 ## Sürümler
 
-Yayımlanan etiketler ve ekler [Releases](https://github.com/lezgindurmaz/CINEFX-Video-Editor/releases) bölümündedir. Ana dalda kaynak bulunmadığı için release’leri ilgili kaynak dalıyla karşılaştırın.
+Son yayımlanan etiket [v1.6.0](https://github.com/lezgindurmaz/CINEFX-Video-Editor/releases/tag/v1.6.0); release'e indirilebilir dosya eklenmemiş. Kaynak kodu varsayılan dalda değil, iki farklı aday dalda olduğundan bu etiketin hangi kaynak durumunu temsil ettiği doğrulanmadı.
 
 ## Lisans
 
